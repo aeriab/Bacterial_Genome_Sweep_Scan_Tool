@@ -508,10 +508,15 @@
     const y = new Float32Array(n);
     const colorCode = new Uint8Array(n);
     let yMax = 0.5;
+    // A pooled window counts as a sweep only if its pooled P_neu <= maxPneu (0.01 for the
+    // bacterial scans). A manifest may set `sweep_max_pneu` (e.g. 1.0 = plain argmax, as in
+    // Harris et al. 2026 Text S6 for the human CEU scan).
+    const mp = entry.manifest.sweep_max_pneu;
+    const maxPneu = (typeof mp === 'number') ? mp : 0.01;
     for (let i = 0; i < n; i++) {
       const vn = pnPooled[i], vh = phPooled[i], vs = psPooled[i];
       let cc;
-      if (vn > 0.01) {
+      if (vn > maxPneu) {
         cc = LABEL_NEUTRAL;
       } else if (vn >= vs && vn >= vh) {
         cc = LABEL_NEUTRAL;
@@ -1123,6 +1128,8 @@
       const entry = await loadSpeciesData(species);
       state.species = species;
       state.viewport = { xMin: 0, xMax: entry.manifest.x_max };
+      // Datasets may suggest a starting pooling (e.g. 5 windows for the human CEU scan, Text S6).
+      if (Number.isFinite(entry.manifest.default_pool)) setBinSize(entry.manifest.default_pool);
       searchInput.value = prettySpeciesName(species);
       dropdownEl.classList.add('hidden');
       populateGeneContigSelect(entry);
