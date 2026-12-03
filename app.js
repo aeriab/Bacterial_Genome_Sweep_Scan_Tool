@@ -34,6 +34,7 @@
     annotateSweeps: false,
     sweepThreshold: 20,
     showPeaks: false,
+    showAnnotations: true,   // toggles drawing of all gene/region annotations (the list stays editable)
     species: null,
     viewport: null, // {xMin, xMax} in continuous genome coordinate for the current species
     // Drag positions for the two PNG-export overlays, each {fx, fy} as a
@@ -707,7 +708,7 @@
     // user annotations, so both go through geneAnnotationPixels / drawGeneLabel.
     const bandSpecs = [
       ...(state.showPeaks ? getPeaksFor(state.species).map(p => ({ ...p, color: peakColor(p.kind) })) : []),
-      ...getGeneAnnotationsFor(state.species),
+      ...(state.showAnnotations ? getGeneAnnotationsFor(state.species) : []),
     ];
     const genes = bandSpecs
       .map(a => geneAnnotationPixels(a, entry, xToPx, xMin, xMax))
@@ -1239,6 +1240,11 @@
     state.sweepThreshold = Math.max(2, Math.round(+sweepThresholdInput.value) || 2);
     sweepThresholdInput.value = state.sweepThreshold;
     setLegendRunVisibility();
+    scheduleRender();
+  });
+  const showAnnotationsCb = document.getElementById('show-annotations');
+  showAnnotationsCb.addEventListener('change', () => {
+    state.showAnnotations = showAnnotationsCb.checked;
     scheduleRender();
   });
   showPeaksCb.addEventListener('change', () => {
