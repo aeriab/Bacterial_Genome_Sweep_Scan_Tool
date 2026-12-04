@@ -156,6 +156,12 @@
     "x_max": 2869269205.0
   },
   {
+    "species": "Human_CEU_DANN_Mariana_original_mask1.2Mb_epoch22",
+    "n_windows": 90478,
+    "n_contigs": 22,
+    "x_max": 2867802567.0
+  },
+  {
     "species": "Human_CEU_DANN_Mariana_weights_our_windows_epoch22",
     "n_windows": 92651,
     "n_contigs": 22,

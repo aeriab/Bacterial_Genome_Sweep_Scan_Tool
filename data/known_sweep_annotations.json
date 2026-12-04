@@ -3405,5 +3405,376 @@
    "color": "#8e44ad",
    "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 21:30318126); genes: N6AMT1 , RWDD2B , LTN1 , CCT8 , MAP3K7CL , USP16"
   }
+ ],
+ "Human_CEU_DANN_Mariana_original_mask1.2Mb_epoch22": [
+  {
+   "id": "known_Mathieson2015_LCT",
+   "contigNum": "002",
+   "startBp": 136508646,
+   "endBp": 136708646,
+   "text": "LCT",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs4988235), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_TLR1/TLR6/TLR10",
+   "contigNum": "004",
+   "startBp": 38715502,
+   "endBp": 38915502,
+   "text": "TLR1/TLR6/TLR10",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs4833103), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_SLC45A2",
+   "contigNum": "005",
+   "startBp": 33851693,
+   "endBp": 34051693,
+   "text": "SLC45A2",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs16891982), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_SLC22A4",
+   "contigNum": "005",
+   "startBp": 131565034,
+   "endBp": 131765034,
+   "text": "SLC22A4",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs272872), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_ZKSCAN3",
+   "contigNum": "006",
+   "startBp": 28222296,
+   "endBp": 28422296,
+   "text": "ZKSCAN3",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs6903823), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_HLA",
+   "contigNum": "006",
+   "startBp": 32312435,
+   "endBp": 32512435,
+   "text": "HLA",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs2269424), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_FADS1/FADS2",
+   "contigNum": "011",
+   "startBp": 61469830,
+   "endBp": 61669830,
+   "text": "FADS1/FADS2",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs174546), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_NADSYN1/DHCR7",
+   "contigNum": "011",
+   "startBp": 71067449,
+   "endBp": 71267449,
+   "text": "NADSYN1/DHCR7",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs7940244), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_GRM5",
+   "contigNum": "011",
+   "startBp": 88494960,
+   "endBp": 88694960,
+   "text": "GRM5",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs7119749), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_ATXN2/SH2B3",
+   "contigNum": "012",
+   "startBp": 111907756,
+   "endBp": 112107756,
+   "text": "ATXN2/SH2B3",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs653178), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_HERC2/OCA2",
+   "contigNum": "015",
+   "startBp": 28265618,
+   "endBp": 28465618,
+   "text": "HERC2/OCA2",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs12913832), hg19"
+  },
+  {
+   "id": "known_Mathieson2015_SLC24A5",
+   "contigNum": "015",
+   "startBp": 48326484,
+   "endBp": 48526484,
+   "text": "SLC24A5",
+   "color": "#9acd00",
+   "note": "Mathieson et al. 2015 (rs1426654), hg19"
+  },
+  {
+   "id": "known_KITLG",
+   "contigNum": "012",
+   "startBp": 88738807,
+   "endBp": 88938807,
+   "text": "KITLG",
+   "color": "#9acd00",
+   "note": "Harris 2026 Fig 4 label; Dataset S3 CEU peak"
+  },
+  {
+   "id": "known_HarrisS3_CEU_1_56436499",
+   "contigNum": "001",
+   "startBp": 56386499,
+   "endBp": 56486499,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 1:56436499); genes: none"
+  },
+  {
+   "id": "known_HarrisS3_CEU_1_73457326",
+   "contigNum": "001",
+   "startBp": 73407326,
+   "endBp": 73507326,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 1:73457326); genes: none"
+  },
+  {
+   "id": "known_HarrisS3_CEU_2_72737404",
+   "contigNum": "002",
+   "startBp": 72687404,
+   "endBp": 72787404,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 2:72737404); genes: SPR , CYP26B1, EMX1 , EXOC6B , SFXN5"
+  },
+  {
+   "id": "known_HarrisS3_CEU_2_136374758",
+   "contigNum": "002",
+   "startBp": 136324758,
+   "endBp": 136424758,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 2:136374758); genes:  CCNT2 , MAP3K19 , UBXN4 , MCM6, CXCR4 , MGAT5 , ACMSD, RAB3GAP1 , ZRANB3 , R3HDM1 , LCT , DARS1 , TMEM163 , THSD7B"
+  },
+  {
+   "id": "known_HarrisS3_CEU_2_152935228",
+   "contigNum": "002",
+   "startBp": 152885228,
+   "endBp": 152985228,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 2:152935228); genes: ARL5A , STAM2 , NEB , CACNB4, FMNL2"
+  },
+  {
+   "id": "known_HarrisS3_CEU_2_178565004",
+   "contigNum": "002",
+   "startBp": 178515004,
+   "endBp": 178615004,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 2:178565004); genes: TTC30B , TTC30A, PDE11A , AGPS"
+  },
+  {
+   "id": "known_HarrisS3_CEU_4_34323750",
+   "contigNum": "004",
+   "startBp": 34273750,
+   "endBp": 34373750,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 4:34323750); genes: none"
+  },
+  {
+   "id": "known_HarrisS3_CEU_4_171846880",
+   "contigNum": "004",
+   "startBp": 171796880,
+   "endBp": 171896880,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 4:171846880); genes: none"
+  },
+  {
+   "id": "known_HarrisS3_CEU_5_54739839",
+   "contigNum": "005",
+   "startBp": 54689839,
+   "endBp": 54789839,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 5:54739839); genes: GZMA  , MCIDAS , CCNO , MIR5687, CDC20B , GPX8 , DHX29 , SLC38A9 , DDX4 , MTREX , PLPP1"
+  },
+  {
+   "id": "known_HarrisS3_CEU_5_74773771",
+   "contigNum": "005",
+   "startBp": 74723771,
+   "endBp": 74823771,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 5:74773771); genes: GCNT4 , HMGCR , ANKDD1B , CERT1 , POLK , POC5 , ANKRD31"
+  },
+  {
+   "id": "known_HarrisS3_CEU_5_112648900",
+   "contigNum": "005",
+   "startBp": 112598900,
+   "endBp": 112698900,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 5:112648900); genes: TSSK1B, MCC , YTHDC2"
+  },
+  {
+   "id": "known_HarrisS3_CEU_5_115600700",
+   "contigNum": "005",
+   "startBp": 115550700,
+   "endBp": 115650700,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 5:115600700); genes:  ARL14EPL , COMMD10 , SEMA6A"
+  },
+  {
+   "id": "known_HarrisS3_CEU_6_30124634",
+   "contigNum": "006",
+   "startBp": 30074634,
+   "endBp": 30174634,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 6:30124634); genes: HLA-DPB1,HLA-DPA1,COL11A2,RXRB,SLC39A7,HLA-DOA,HSD17B8,RING1,BRD2,VPS52,HLA-DMA,RPS18,HLA-DMB,B3GALT4,WDR46,PFDN6,RGL2,TAPBP,ZBTB22,DAXX,PSMB9,TAP1,PSMB8,TAP2,KIFC1,HLA-DOB"
+  },
+  {
+   "id": "known_HarrisS3_CEU_6_54500254",
+   "contigNum": "006",
+   "startBp": 54450254,
+   "endBp": 54550254,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 6:54500254); genes: TINAG , FAM83B"
+  },
+  {
+   "id": "known_HarrisS3_CEU_6_169999637",
+   "contigNum": "006",
+   "startBp": 169949637,
+   "endBp": 170049637,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 6:169999637); genes: C6orf120 , TCTE3 , WDR27 , PHF10 , ERMARD"
+  },
+  {
+   "id": "known_HarrisS3_CEU_7_120167574",
+   "contigNum": "007",
+   "startBp": 120117574,
+   "endBp": 120217574,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 7:120167574); genes: ING3 , KCND2 , TSPAN12, CPED1"
+  },
+  {
+   "id": "known_HarrisS3_CEU_8_18568906",
+   "contigNum": "008",
+   "startBp": 18518906,
+   "endBp": 18618906,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 8:18568906); genes: PSD3"
+  },
+  {
+   "id": "known_HarrisS3_CEU_8_51502634",
+   "contigNum": "008",
+   "startBp": 51452634,
+   "endBp": 51552634,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 8:51502634); genes:  PCMTD1 , ST18 , SNTG1 , PXDNL"
+  },
+  {
+   "id": "known_HarrisS3_CEU_12_46794033",
+   "contigNum": "012",
+   "startBp": 46744033,
+   "endBp": 46844033,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 12:46794033); genes: SLC38A1 , SLC38A2, SLC38A4"
+  },
+  {
+   "id": "known_HarrisS3_CEU_12_88838807",
+   "contigNum": "012",
+   "startBp": 88788807,
+   "endBp": 88888807,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 12:88838807); genes: C12orf50, C12orf29, TMTC3 , KITLG , CEP290"
+  },
+  {
+   "id": "known_HarrisS3_CEU_12_103306258",
+   "contigNum": "012",
+   "startBp": 103256258,
+   "endBp": 103356258,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 12:103306258); genes: ASCL1 , PAH"
+  },
+  {
+   "id": "known_HarrisS3_CEU_12_123547706",
+   "contigNum": "012",
+   "startBp": 123497706,
+   "endBp": 123597706,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 12:123547706); genes:  HCAR2 , HCAR3 , HCAR1 , OGFOD2 , ARL6IP4, ZCCHC8 , RSRC2 , DENR , CCDC62 , VPS37B , ABCB9 , PITPNM2 , MPHOSPH9 , CDK2AP1 , SBNO1 , KMT5A , RILPL2 , SNRNP35 , TMED2 , DDX55 , EIF2B1 , TCTN2 , KNTC1 , HIP1R , RILPL1 , GTF2H3 , C12orf65"
+  },
+  {
+   "id": "known_HarrisS3_CEU_14_65438425",
+   "contigNum": "014",
+   "startBp": 65388425,
+   "endBp": 65488425,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 14:65438425); genes:  GPX2 , CHURC1 , RAB15 , FNTB , MAX , SPTB , CHURC1-FNTB"
+  },
+  {
+   "id": "known_HarrisS3_CEU_15_28573466",
+   "contigNum": "015",
+   "startBp": 28523466,
+   "endBp": 28623466,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 15:28573466); genes: GOLGA8F , GOLGA8G , GOLGA6L7 , GOLGA8M , HERC2 , PDCD6IPP2 , OCA2"
+  },
+  {
+   "id": "known_HarrisS3_CEU_16_78549337",
+   "contigNum": "016",
+   "startBp": 78499337,
+   "endBp": 78599337,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 16:78549337); genes: WWOX"
+  },
+  {
+   "id": "known_HarrisS3_CEU_19_37890238",
+   "contigNum": "019",
+   "startBp": 37840238,
+   "endBp": 37940238,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 19:37890238); genes: ZNF585A , ZNF790 , ZNF829 , ZNF568 , ZNF420 , ZNF585B , ZNF383 , ZNF875 , ZNF569 , ZNF570, ZNF540 , ZNF571 , ZNF781 , ZNF607 , ZNF573 , WDR87BP , WDR87 , ZNF345 , ZNF527 , ZNF793 , ZFP30 , SIPA1L3 , LINC01535"
+  },
+  {
+   "id": "known_HarrisS3_CEU_20_34347343",
+   "contigNum": "020",
+   "startBp": 34297343,
+   "endBp": 34397343,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 20:34347343); genes: NFS1,ROMO1,RBM39,CPNE1,RBM12,PHF20,SPAG4,ERGIC3,C20orf173,CEP250,SCAND1,GDF5,CNBD2,UQCC1"
+  },
+  {
+   "id": "known_HarrisS3_CEU_21_30318126",
+   "contigNum": "021",
+   "startBp": 30268126,
+   "endBp": 30368126,
+   "text": "S3 CEU peak",
+   "color": "#8e44ad",
+   "note": "Harris et al. 2026 Dataset S3 CEU sweep peak (hg19 21:30318126); genes: N6AMT1 , RWDD2B , LTN1 , CCT8 , MAP3K7CL , USP16"
+  }
  ]
 }
